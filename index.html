@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Link Lounge</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+
+    body {
+      font-family: 'Inter', sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: flex-start;
+      min-height: 100vh;
+      margin: 0;
+      background: #FAF3E0;
+      padding: 40px 20px;
+      color: #1d1d1d;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      text-align: center;
+    }
+
+    h1 {
+      margin-bottom: 25px;
+      font-size: 2rem;
+      font-weight: 700;
+      color: #2D2D2D;
+    }
+
+    .portfoliocard { 
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      padding: 20px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+      color: #f093fb;
+      font-weight: 600;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .fallcard {
+      background: linear-gradient(135deg, #ff6b35 0%, #d63031 50%, #ff4757 100%);
+      padding: 20px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+      color: #FFFFFF;
+      font-weight: 600;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .foreigncard {
+      background: #111827;
+      padding: 20px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+      color: #FFFF00;
+      font-weight: 600;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .mahoganycard {
+      background: #c65b09;
+      padding: 20px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+      color: #FFFDD0;
+      font-weight: 600;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    /*.card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      text-decoration: none;
+      color: #1d1d1d;
+      font-weight: 600;
+      margin-bottom: 18px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    } */
+
+    .card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    }
+
+    .icon {
+      width: 50px;
+      height: 50px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.5rem;
+    }
+
+    /* Individual branding colors for variety */
+    /*.portfolio { background: #ffe4f3; }
+    .fallfix { background: #fdf2e9; }
+    .freedom { background: #e8f7f0; }
+    .mahogany { background: #fff3e0; } */
+
+    footer {
+      margin-top: 30px;
+      font-size: 0.9rem;
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>✨The Link Lounge✨</h1>
+
+    <a href="https://kweenportfolio.netlify.app" class="portfoliocard">
+      <div class="icon portfolio">👩🏾‍💻</div>
+      <span>Kween's Portfolio</span>
+    </a>
+
+    <a href="https://thefallfix.netlify.app" class="fallcard">
+      <div class="icon fallfix">🍂</div>
+      <span>The Fall Fix</span>
+    </a>
+
+    <a href="https://foreignfreedom.com" class="foreigncard">
+      <div class="icon freedom">🌍</div>
+      <span>Foreign Freedom</span>
+    </a>
+
+    <a href="https://mahoganyandmango.com" class="mahoganycard">
+      <div class="icon mahogany">🥭</div>
+      <span>Mahogany & Mango</span>
+    </a>
+
+  </div>
+</body>
+</html>
